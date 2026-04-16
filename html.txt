@@ -1,0 +1,35 @@
+<html>
+<head>
+<tittle>poem</tittle>
+<body>
+<h1>poem</h1>
+<h2>the rose family </h2><pre><p>
+the rose is a rose
+and was alays a roes
+but the theory now gose
+that the apple's a rose
+and the pear is and so's
+the plum i suppose
+the dear only knows
+what will next prove a rose
+you of course are a rose
+but were always a rose
+
+<p>
+<b><u><i>poem2
+<u><b><i>awaking in bangaluru </u><b><i>
+<pre><P>
+curain frcing thir will
+agaist the wid
+children sleep
+exchanging dreams with
+seraphin the city
+drages ifself awake on
+subway straps and
+i an alarm as a
+runor of war
+life stretching into dawn
+unasked and unheeded
+<p>
+<body>
+<html>
